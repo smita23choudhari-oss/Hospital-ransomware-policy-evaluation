@@ -1,0 +1,13 @@
+option,parameter,case,factor,cost_per_day_averted_usd,most_cost_effective_option
+Voluntary Grants,federal_cost_10yr_usd,low,0.5,81054.0,CMS CoP Standards
+Voluntary Grants,federal_cost_10yr_usd,high,1.5,243161.0,CMS CoP Standards
+Voluntary Grants,effectiveness_pct_reduction,low,0.5,324215.0,CMS CoP Standards
+Voluntary Grants,effectiveness_pct_reduction,high,1.5,108072.0,CMS CoP Standards
+CMS CoP Standards,federal_cost_10yr_usd,low,0.5,2251.0,CMS CoP Standards
+CMS CoP Standards,federal_cost_10yr_usd,high,1.5,6754.0,CMS CoP Standards
+CMS CoP Standards,effectiveness_pct_reduction,low,0.5,9006.0,CMS CoP Standards
+CMS CoP Standards,effectiveness_pct_reduction,high,1.5,3002.0,CMS CoP Standards
+Regional Response Hubs,federal_cost_10yr_usd,low,0.5,18997.0,CMS CoP Standards
+Regional Response Hubs,federal_cost_10yr_usd,high,1.5,56991.0,CMS CoP Standards
+Regional Response Hubs,effectiveness_pct_reduction,low,0.5,75988.0,CMS CoP Standards
+Regional Response Hubs,effectiveness_pct_reduction,high,1.5,25329.0,CMS CoP Standards

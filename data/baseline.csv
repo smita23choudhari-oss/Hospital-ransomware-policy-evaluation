@@ -1,0 +1,5 @@
+parameter,value,unit,source
+hospitals_affected_per_year,141,hospitals,"Emsisoft, State of Ransomware in the US 2023 (memo ref. 4/5)"
+average_downtime_days,21,days per incident,"Emsisoft, State of Ransomware in the US 2023 (memo ref. 4/5)"
+baseline_downtime_days_per_year,2961,hospital-days,Derived: 141 x 21
+evaluation_horizon_years,10,years,Memo criterion 1

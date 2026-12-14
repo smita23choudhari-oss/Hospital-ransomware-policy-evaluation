@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reducing Ransomware-Driven Hospital Disruptions | Policy Evaluation</title>
+<style>
+  :root{--ink:#1b2430;--muted:#5d6b7a;--line:#e3e7ec;--bg:#f7f8fa;--card:#fff;
+        --o1:#6b7a8f;--o2:#1f6f8b;--o3:#c88b3a;}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+  header{background:#12324a;color:#fff;padding:56px 24px 44px}
+  header .wrap{max-width:980px;margin:auto}
+  header p.kicker{text-transform:uppercase;letter-spacing:.12em;font-size:12px;opacity:.7;margin:0 0 10px}
+  header h1{font-size:clamp(26px,4vw,40px);line-height:1.15;margin:0 0 14px;max-width:760px}
+  header p.sub{opacity:.85;max-width:680px;margin:0}
+  main{max-width:980px;margin:auto;padding:28px 24px 60px}
+  section{margin:36px 0}
+  h2{font-size:22px;margin:0 0 6px}
+  .lede{color:var(--muted);margin:0 0 18px}
+  .stat{display:flex;gap:16px;flex-wrap:wrap}
+  .stat div{flex:1 1 180px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+  .stat b{display:block;font-size:30px;font-variant-numeric:tabular-nums}
+  .stat span{color:var(--muted);font-size:14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+  .opt{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--c);border-radius:10px;padding:18px}
+  .opt h3{margin:0 0 4px;font-size:16px}
+  .opt .tag{font-size:12px;color:var(--muted);margin-bottom:12px}
+  .opt.rec{box-shadow:0 0 0 2px var(--o2)}
+  .badge{display:inline-block;background:var(--o2);color:#fff;font-size:11px;font-weight:600;padding:2px 8px;border-radius:99px;margin-left:6px;vertical-align:2px}
+  label{display:block;font-size:13px;color:var(--muted);margin-top:10px}
+  label output{float:right;color:var(--ink);font-weight:600;font-variant-numeric:tabular-nums}
+  input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:6px;border-radius:3px;background:#e3e7ec;margin:10px 0 4px}
+  input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:16px;height:16px;border-radius:50%;background:var(--c);border:2px solid #fff;box-shadow:0 0 0 1px var(--c);cursor:pointer}
+  input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:var(--c);border:2px solid #fff;cursor:pointer}
+  .res{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line);font-size:14px}
+  .res div{display:flex;justify-content:space-between}
+  .res b{font-variant-numeric:tabular-nums}
+  .chart{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+  .bar{display:flex;align-items:center;gap:10px;margin:10px 0;font-size:14px}
+  .bar .name{width:170px;flex:none}
+  .bar .track{flex:1;background:#eef1f4;border-radius:6px;height:26px;position:relative}
+  .bar .fill{height:100%;border-radius:6px;transition:width .25s}
+  .bar .val{width:110px;text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+  .verdict{background:#e8f2f6;border-left:4px solid var(--o2);padding:14px 18px;border-radius:6px;margin-top:16px}
+  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:14px}
+  th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left}
+  th{background:#f0f3f6;font-weight:600}
+  ul.rc{padding-left:18px}
+  button{font:inherit;font-size:13px;background:none;border:1px solid var(--line);border-radius:6px;padding:6px 12px;cursor:pointer}
+  footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:18px}
+  a{color:var(--o2)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <p class="kicker">Policy Evaluation Memo · PUBH 6012</p>
+  <h1>What should HHS do to reduce ransomware-driven hospital care disruptions?</h1>
+  <p class="sub">Three federal options compared on 10-year federal cost and reduction in clinically significant hospital downtime. Smita Sudesh Choudhari, MPH Candidate (Global Health).</p>
+</div></header>
+
+<main>
+<section>
+  <h2>The problem</h2>
+  <p class="lede">Ransomware takes EHRs, labs, radiology and medication systems offline. That delays and diverts care, and has been linked with worse patient outcomes.</p>
+  <div class="stat">
+    <div><b>141</b><span>hospitals hit by ransomware (2023)</span></div>
+    <div><b>~21 days</b><span>average downtime per incident</span></div>
+    <div><b>2,961</b><span>hospital-days of clinically significant disruption per year</span></div>
+  </div>
+</section>
+
+<section>
+  <h2>Root causes</h2>
+  <ul class="rc">
+    <li><b>Governance:</b> cybersecurity treated as an IT expense, not a patient-safety risk; weak board accountability.</li>
+    <li><b>Technology:</b> legacy systems and devices, weak segmentation, too few immutable/offline backups.</li>
+    <li><b>People:</b> security staff shortages in smaller hospitals; uneven training.</li>
+    <li><b>Methods:</b> slow patching, weak continuity planning, vendor remote-access exposure.</li>
+    <li><b>External:</b> third-party compromise and ransomware-as-a-service.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Test the options</h2>
+  <p class="lede">Values start at the memo's estimates. Drag the sliders to test your own assumptions; the chart and verdict update live. <button id="reset">Reset to memo estimates</button></p>
+  <div class="grid" id="opts"></div>
+</section>
+
+<section>
+  <h2>Federal cost per downtime-day averted</h2>
+  <p class="lede">10-year federal cost ÷ downtime-days averted over 10 years. Lower is better.</p>
+  <div class="chart" id="chart"></div>
+  <div class="verdict" id="verdict"></div>
+</section>
+
+<section>
+  <h2>Recommendation</h2>
+  <p><b>Option 2: mandatory minimum cybersecurity standards through CMS Conditions of Participation.</b> It gives the largest reduction in downtime at the lowest federal outlay, and it fixes the root governance gap by tying cyber readiness to Medicare/Medicaid participation. To protect access, CMS should phase it in, start with high-impact controls (MFA, immutable backups, segmentation), and pair it with technical assistance and hardship pathways for rural and safety-net hospitals.</p>
+  <table>
+    <tr><th>Criterion</th><th>Option 1: Voluntary Grants</th><th>Option 2: CMS CoP Standards</th><th>Option 3: Response Hubs</th></tr>
+    <tr><td>10-year federal cost</td><td>$1.2B</td><td><b>$80M</b></td><td>$450M</td></tr>
+    <tr><td>Reduction in downtime-days</td><td>25%</td><td><b>60%</b></td><td>40%</td></tr>
+  </table>
+</section>
+
+<footer>
+  Estimates are planning figures from the memo, not empirical program evaluations. Federal outlays only; hospital compliance costs are excluded.
+  Full memo, data and reproducible Python analysis are in the repository.
+</footer>
+</main>
+
+<script>
+const BASE = 2961, YEARS = 10;
+const MEMO = [
+  {id:1,name:"Voluntary Cyber-Hygiene Grants",tag:"Prevention · voluntary",color:"var(--o1)",cost:1200,eff:25},
+  {id:2,name:"CMS Conditions of Participation",tag:"Prevention + recovery · mandatory",color:"var(--o2)",cost:80,eff:60,rec:true},
+  {id:3,name:"Regional Cyber-Response Hubs",tag:"Recovery · reactive",color:"var(--o3)",cost:450,eff:40}
+];
+let state = MEMO.map(o=>({...o}));
+const money = m => m>=1000 ? `$${(m/1000).toFixed(2)}B` : `$${Math.round(m)}M`;
+const usd = v => "$"+Math.round(v).toLocaleString("en-US");
+
+function renderCards(){
+  document.getElementById("opts").innerHTML = state.map((o,i)=>`
+    <div class="opt ${o.rec?'rec':''}" style="--c:${o.color}">
+      <h3>Option ${o.id}: ${o.name}${o.rec?'<span class="badge">Recommended</span>':''}</h3>
+      <div class="tag">${o.tag}</div>
+      <label>10-year federal cost <output id="co${i}">${money(o.cost)}</output>
+        <input type="range" min="10" max="2500" step="10" value="${o.cost}" data-i="${i}" data-k="cost"></label>
+      <label>Reduction in downtime-days <output id="eo${i}">${o.eff}%</output>
+        <input type="range" min="1" max="100" step="1" value="${o.eff}" data-i="${i}" data-k="eff"></label>
+      <div class="res">
+        <div><span>Days averted / year</span><b id="da${i}"></b></div>
+        <div><span>Cost per day averted</span><b id="cp${i}"></b></div>
+      </div>
+    </div>`).join("");
+  document.querySelectorAll("#opts input").forEach(el=>el.addEventListener("input",e=>{
+    const i=+e.target.dataset.i,k=e.target.dataset.k; state[i][k]=+e.target.value; update();
+  }));
+}
+
+function update(){
+  const r = state.map(o=>{const days=BASE*o.eff/100; return {...o,days,cpd:o.cost*1e6/(days*YEARS)};});
+  const max = Math.max(...r.map(x=>x.cpd));
+  r.forEach((o,i)=>{
+    document.getElementById("co"+i).textContent=money(o.cost);
+    document.getElementById("eo"+i).textContent=o.eff+"%";
+    document.getElementById("da"+i).textContent=Math.round(o.days).toLocaleString("en-US");
+    document.getElementById("cp"+i).textContent=usd(o.cpd);
+  });
+  document.getElementById("chart").innerHTML = r.map(o=>`
+    <div class="bar"><div class="name">Option ${o.id}</div>
+      <div class="track"><div class="fill" style="width:${Math.max(1,o.cpd/max*100)}%;background:${o.color}"></div></div>
+      <div class="val">${usd(o.cpd)}</div></div>`).join("");
+  const best = r.reduce((a,b)=>a.cpd<b.cpd?a:b);
+  const dominated = r.filter(o=>r.some(b=>b.id!==o.id&&b.cost<=o.cost&&b.eff>=o.eff)).map(o=>"Option "+o.id);
+  document.getElementById("verdict").innerHTML =
+    `<b>Most cost-effective: Option ${best.id} (${best.name})</b> at ${usd(best.cpd)} per downtime-day averted.` +
+    (dominated.length?` ${dominated.join(" and ")} ${dominated.length>1?"are":"is"} dominated (another option is both cheaper and more effective).`:"");
+}
+
+document.getElementById("reset").onclick=()=>{state=MEMO.map(o=>({...o}));renderCards();update();};
+renderCards(); update();
+</script>
+</body>
+</html>

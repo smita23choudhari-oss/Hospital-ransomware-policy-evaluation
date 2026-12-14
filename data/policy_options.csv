@@ -1,0 +1,4 @@
+option_id,option_name,short_name,mechanism,federal_cost_10yr_usd,effectiveness_pct_reduction,effectiveness_rating,cost_rating
+1,Voluntary Cyber-Hygiene Incentive Grants (Targeted Subsidies),Voluntary Grants,Prevention (voluntary),1200000000,0.25,Moderate,High
+2,Mandatory Minimum Cybersecurity Standards via CMS Conditions of Participation,CMS CoP Standards,Prevention + recovery (mandatory),80000000,0.60,High,Low
+3,Regional Federal Cyber-Response Hubs (Shared Incident Response & Recovery),Regional Response Hubs,Recovery (reactive),450000000,0.40,Moderate,Medium
