@@ -6,7 +6,7 @@
 
 Ransomware attacks don't just steal data — they take EHRs, labs, radiology and medication systems offline, delaying and diverting patient care. This project evaluates three federal policy options for reducing ransomware-driven hospital downtime, and backs the memo's recommendation with a small, reproducible cost-effectiveness analysis.
 
-📄 **[Read the full policy memo](memo/policy_memo.md)** · 🌐 **Interactive summary:** `docs/index.html` (see *GitHub Pages* below)
+📄 **[Read the full policy memo](memo/policy_memo.md)** · 🌐 **[Interactive summary](https://smita23choudhari-oss.github.io/Hospital-ransomware-policy-evaluation/)** (see *GitHub Pages* below)
 
 ---
 
@@ -62,8 +62,7 @@ Root causes span governance (cyber treated as an IT cost, not a patient-safety r
 
 ## Reproduce the analysis
 
-```bash
-git clone https://github.com/<your-username>/hospital-ransomware-policy-evaluation.git
+```bashgit clone https://github.com/smita23choudhari-oss/Hospital-ransomware-policy-evaluation.git
 cd hospital-ransomware-policy-evaluation
 pip install -r requirements.txt
 python analysis/evaluate_options.py
